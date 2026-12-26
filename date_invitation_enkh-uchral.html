@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff4f7">
+<title>Энх-Учралд зориулсан урилга ♡</title>
+<style>
+:root{--pink:#d97899;--deep:#98506d;--soft:#fff3f6;--cream:#fffaf6;--ink:#654653}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:radial-gradient(circle at 15% 15%,#ffe1eb 0,transparent 30%),radial-gradient(circle at 85% 80%,#f7e6db 0,transparent 28%),linear-gradient(135deg,#fffaf7,#fff0f5);overflow-x:hidden}
+main{width:min(92%,620px);margin:34px auto;padding:26px 22px 32px;background:#ffffffd9;border:1px solid #f4d9e2;border-radius:28px;box-shadow:0 18px 60px #9c5e7518;text-align:center;position:relative}
+.flower{font-size:28px;letter-spacing:10px;animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-7px)}}
+.eyebrow{font:12px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#b77b91;margin:15px 0}
+h1{font-size:clamp(30px,8vw,48px);font-weight:normal;color:var(--deep);line-height:1.15;margin:8px 0}
+h2{font-size:25px;font-weight:normal;color:var(--deep)}
+p{line-height:1.7}
+.intro{max-width:430px;margin:16px auto 22px;font-size:17px}
+.rule{width:70px;height:1px;background:#e9bdcd;margin:22px auto}
+button,.btn{border:0;border-radius:999px;padding:14px 24px;font-size:16px;cursor:pointer;transition:transform .2s,box-shadow .2s;font-family:Arial,sans-serif}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #d9789980;outline-offset:3px}
+.primary{background:linear-gradient(135deg,#d97899,#bd6485);color:white;box-shadow:0 8px 20px #d9789940}
+.secondary{background:#f5e6ec;color:#966077}
+button:hover{transform:translateY(-2px)}
+.actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;min-height:54px;position:relative;margin:24px auto 8px}
+#noBtn{position:relative}
+.hidden{display:none!important}
+.note{font:12px Arial,sans-serif;color:#b18a99}
+.panel{text-align:left;margin:20px auto 0;max-width:470px}
+label{display:block;font:14px Arial,sans-serif;color:#80596a;margin:15px 0 7px}
+input,select,textarea{width:100%;padding:13px 14px;border:1px solid #ecd3dd;border-radius:13px;background:#fffdfd;color:#654653;font:15px Arial,sans-serif}
+textarea{min-height:82px;resize:vertical}
+.options{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.option{display:flex;align-items:center;gap:9px;padding:12px;border:1px solid #efd8e1;border-radius:14px;background:#fffafb;font:14px Arial,sans-serif}
+.option input{width:auto;accent-color:#c96f90}
+.full{width:100%;margin-top:22px}
+.success{font-size:18px;color:#99536e}
+.small{font:12px Arial,sans-serif;color:#a1818d}
+#toast{min-height:25px;color:#a54f72;font:14px Arial,sans-serif;margin-top:10px}
+@media(max-width:430px){main{margin:14px auto;padding:22px 16px 28px}.options{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<main>
+  <div class="flower" aria-hidden="true">✿ ❀ ✿</div>
+  <div class="eyebrow">A little invitation, made just for you</div>
+  <section id="welcome">
+    <h1>Эрхэм хүндэт<br>Энх-Учрал танаа ♡</h1>
+    <div class="rule"></div>
+    <p class="intro">Таныг надтай нэгэн дурсамжтай өдрийг хамт өнгөрүүлэхийг урьж байна.</p>
+    <h2>Надтай болзоонд явах уу?</h2>
+    <div class="actions" id="actions">
+      <button class="primary" id="yesBtn">ТИЙМ ♡</button>
+      <button class="secondary" id="noBtn">ҮГҮЙ</button>
+    </div>
+    <div id="noMessage" class="note">Нэгийг нь сонгоорой… 🌷</div>
+    <p class="small">With love, just for you.</p>
+  </section>
+
+  <section id="planner" class="hidden">
+    <div class="eyebrow">Yay! You said yes</div>
+    <h1>Ямар гоё мэдээ вэ! ♡</h1>
+    <p>Тэгвэл бидний болзоог хамтдаа төлөвлөцгөөе.</p>
+    <div class="panel">
+      <label for="date">♡ Болзооны өдөр</label>
+      <input id="date" type="date" required>
+      <label for="time">♡ Уулзах цаг</label>
+      <input id="time" type="time" required>
+      <label>♡ Хамтдаа юу хийх вэ? (нэгээс олон сонгож болно)</label>
+      <div class="options">
+        <label class="option"><input type="checkbox" value="Кино үзэх"> 🎬 Кино үзэх</label>
+        <label class="option"><input type="checkbox" value="Art Museum үзэх"> 🎨 Art Museum</label>
+        <label class="option"><input type="checkbox" value="Автомат тоглоом"> 🕹️ Автомат тоглоом</label>
+        <label class="option"><input type="checkbox" value="Cat Café орох"> 🐈 Cat Café</label>
+        <label class="option"><input type="checkbox" value="Хамт алхах"> 🌷 Хамт алхах</label>
+        <label class="option"><input type="checkbox" value="Бусад"> ✨ Бусад</label>
+      </div>
+      <label for="other">♡ Бусад санаа / хүсэлт</label>
+      <textarea id="other" placeholder="Өөр юу хиймээр байна?"></textarea>
+      <button class="primary full" id="sendBtn">Баталгаажуулах ♡</button>
+      <div id="toast" role="status"></div>
+      <p class="small">Сонголтоо илгээсний дараа урилга баталгаажна.</p>
+    </div>
+  </section>
+
+  <section id="done" class="hidden">
+    <div class="flower">💐</div>
+    <h1>Төлөвлөгөө илгээгдлээ!</h1>
+    <p class="success">Чамтай хамт энэ өдрийг өнгөрүүлэхийг тэсэн ядан хүлээж байна. ♡</p>
+    <p>Удахгүй уулзъя, Энх-Учрал аа.</p>
+  </section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+$('yesBtn').addEventListener('click',()=>{$('welcome').classList.add('hidden');$('planner').classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'});});
+let noCount=0;
+function dodgeNo(){
+  noCount++;
+  const messages=['Итгэлтэй байна уу? 🥺','Нэг сайн бодоод үз дээ…','Үнэхээр ҮГҮЙ гэж үү? 😭','YES гэдэг товч их хөөрхөн байгаа биз?','За за, баригдахгүй нь ээ! 🌷'];
+  $('noMessage').textContent=messages[Math.min(noCount-1,messages.length-1)];
+  const btn=$('noBtn'), area=$('actions');
+  const maxX=Math.max(0,area.clientWidth-btn.offsetWidth);
+  const maxY=24;
+  btn.style.position='relative';
+  btn.style.left=(Math.random()*maxX-maxX/2)+'px';
+  btn.style.top=(Math.random()*maxY-maxY/2)+'px';
+}
+$('noBtn').addEventListener('pointerenter',dodgeNo);
+$('noBtn').addEventListener('click',dodgeNo);
+$('sendBtn').addEventListener('click',async()=>{
+  const date=$('date').value,time=$('time').value;
+  const activities=[...document.querySelectorAll('.options input:checked')].map(x=>x.value);
+  const other=$('other').value.trim();
+  if(!date||!time||activities.length===0){$('toast').textContent='Өдөр, цаг болон дор хаяж нэг үйл ажиллагаа сонгоорой. ♡';return;}
+  const btn=$('sendBtn');btn.disabled=true;btn.textContent='Илгээж байна…';
+  const data={
+    _subject:'Энх-Учралын болзооны урилга — баталгаажсан',
+    name:'Энх-Учрал',
+    status:'ТИЙМ — болзоонд явахыг зөвшөөрсөн',
+    date:date,
+    time:time,
+    activities:activities.join(', '),
+    extra_request:other||'Байхгүй'
+  };
+  try{
+    const res=await fetch('https://formsubmit.co/ajax/gganhuleg36@gmail.com',{
+      method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body:JSON.stringify(data)
+    });
+    if(!res.ok)throw new Error('send failed');
+    const result=await res.json();
+    if(result.success!==true)throw new Error('send failed');
+    $('planner').classList.add('hidden');$('done').classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'});
+  }catch(e){
+    $('toast').textContent='Илгээж чадсангүй. Интернэтээ шалгаад дахин оролдоорой. Эхний удаа имэйл баталгаажуулалт шаардаж магадгүй.';
+    btn.disabled=false;btn.textContent='Дахин илгээх ♡';
+  }
+});
+</script>
+</body>
+</html>
